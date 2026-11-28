@@ -1,9 +1,342 @@
 {
- "generated_at": "2026-11-27T16:45:13Z",
+ "generated_at": "2026-11-28T15:36:59Z",
  "repo": "vllm-project/vllm",
  "force_merge_login": "vllm-bot",
- "window_start": "2026-05-29",
+ "window_start": "2026-05-30",
  "records": [
+  {
+   "number": 69143,
+   "title": "[Bugfix] Defer Nemotron diffusion prompt logprobs until first token output",
+   "url": "https://github.com/vllm-project/vllm/pull/69143",
+   "mergedAt": "2026-11-28T15:11:40Z",
+   "author": "hlin99",
+   "mergedBy": "jeejeelee",
+   "force_merged": false
+  },
+  {
+   "number": 68646,
+   "title": "[ROCm][MiniMax] Enable UMBP KV offloading with M3 and M3.1 mono decode",
+   "url": "https://github.com/vllm-project/vllm/pull/68646",
+   "mergedAt": "2026-11-28T14:42:25Z",
+   "author": "maralbahari",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 67943,
+   "title": "[Perf][UMBP] Ask the other ranks only about objects the first rank holds",
+   "url": "https://github.com/vllm-project/vllm/pull/67943",
+   "mergedAt": "2026-11-28T14:11:41Z",
+   "author": "isytwu",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 62666,
+   "title": "[ROCm][Perf] Extend ROCM_SEGMENTED_ATTN to D=512 for Gemma 4",
+   "url": "https://github.com/vllm-project/vllm/pull/62666",
+   "mergedAt": "2026-11-28T14:08:54Z",
+   "author": "big-yellow-duck",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 70185,
+   "title": "[Bugfix][Model] Enable Inkling 2 expert GEMMs on Rubin (SM107)",
+   "url": "https://github.com/vllm-project/vllm/pull/70185",
+   "mergedAt": "2026-11-28T10:46:37Z",
+   "author": "johncalesp",
+   "mergedBy": "arpera",
+   "force_merged": false
+  },
+  {
+   "number": 70136,
+   "title": "[Performance][Multimodal] Cache interpolated get_abs_pos embeddings in vision encoders",
+   "url": "https://github.com/vllm-project/vllm/pull/70136",
+   "mergedAt": "2026-11-28T10:05:05Z",
+   "author": "QwertyJack",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70349,
+   "title": "[Perf][Qwen4Exp] Use FP8 Q for QSA attention with an FP8 KV cache",
+   "url": "https://github.com/vllm-project/vllm/pull/70349",
+   "mergedAt": "2026-11-28T09:53:55Z",
+   "author": "gau-nernst",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 69244,
+   "title": "[Perf][Model] Export Bailing V2.5 linear attention prefill checkpoints",
+   "url": "https://github.com/vllm-project/vllm/pull/69244",
+   "mergedAt": "2026-11-28T09:12:36Z",
+   "author": "JaredforReal",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 70329,
+   "title": "[Perf][Qwen4Exp] HC up-gate kernel restructure, early PDL trigger, SM100 down from M = 9",
+   "url": "https://github.com/vllm-project/vllm/pull/70329",
+   "mergedAt": "2026-11-28T08:19:30Z",
+   "author": "gau-nernst",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 69889,
+   "title": "[CPU] Support DeepSeekV3 routing in x86 int4/int8 MoE experts",
+   "url": "https://github.com/vllm-project/vllm/pull/69889",
+   "mergedAt": "2026-11-28T07:14:31Z",
+   "author": "aadwived",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 70018,
+   "title": "[Bugfix][MoE] Skip non-local experts before parameter lookup during EP requantization",
+   "url": "https://github.com/vllm-project/vllm/pull/70018",
+   "mergedAt": "2026-11-28T06:34:12Z",
+   "author": "yma11",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 70253,
+   "title": "[Kernel][Perf] Fused GDN MTP: support 16-token verify windows",
+   "url": "https://github.com/vllm-project/vllm/pull/70253",
+   "mergedAt": "2026-11-28T05:21:54Z",
+   "author": "tanish-malekar",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 69334,
+   "title": "[Bugfix][Frontend] Reject non-integer logprobs values in CompletionRequest",
+   "url": "https://github.com/vllm-project/vllm/pull/69334",
+   "mergedAt": "2026-11-28T05:00:30Z",
+   "author": "QRMM",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 64335,
+   "title": "[Bugfix][RL] Destroy the previous NCCL communicator when the weight-transfer engine is re-initialized",
+   "url": "https://github.com/vllm-project/vllm/pull/64335",
+   "mergedAt": "2026-11-28T03:38:58Z",
+   "author": "hivaze",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 70344,
+   "title": "[XPU][CI] Run Intel V1 test on 24+ GiB GPUs",
+   "url": "https://github.com/vllm-project/vllm/pull/70344",
+   "mergedAt": "2026-11-28T03:15:52Z",
+   "author": "zhenwei-intel",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 70077,
+   "title": "[Rust Frontend] Serve /v1/systemone with next-token reads",
+   "url": "https://github.com/vllm-project/vllm/pull/70077",
+   "mergedAt": "2026-11-28T03:13:57Z",
+   "author": "chenzl25",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70341,
+   "title": "[Refactor][Weight Transfer] Expose transport hooks on sparse NCCL engines",
+   "url": "https://github.com/vllm-project/vllm/pull/70341",
+   "mergedAt": "2026-11-28T02:31:39Z",
+   "author": "Windfeng8",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 70356,
+   "title": "[CI]  Size torch CPU threads in tests to the container CPU quota",
+   "url": "https://github.com/vllm-project/vllm/pull/70356",
+   "mergedAt": "2026-11-28T02:17:30Z",
+   "author": "stefankoncarevic",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 64752,
+   "title": "[ROCm] Skip RTLD_GLOBAL libtorch_cpu.so promotion when HSA_TOOLS_LIB is set",
+   "url": "https://github.com/vllm-project/vllm/pull/64752",
+   "mergedAt": "2026-11-28T00:56:47Z",
+   "author": "gurpreet-dhami",
+   "mergedBy": "dllehr-amd",
+   "force_merged": false
+  },
+  {
+   "number": 68806,
+   "title": "[Bugfix][ROCm][MiniMax-M3] Drop the gfx942 native QK-norm/RoPE fallback",
+   "url": "https://github.com/vllm-project/vllm/pull/68806",
+   "mergedAt": "2026-11-28T00:47:12Z",
+   "author": "afriedri-amd",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 66438,
+   "title": "[\u22120.2 min][CI] Speed up image builds: arm64 CPU registry cache + sccache, uncapped Rust relink",
+   "url": "https://github.com/vllm-project/vllm/pull/66438",
+   "mergedAt": "2026-11-28T00:38:37Z",
+   "author": "latioswang",
+   "mergedBy": "khluu",
+   "force_merged": false
+  },
+  {
+   "number": 69778,
+   "title": "[Perf] Fuse SiLU-and-mul with group-128 FP8 input quant for the CUTLASS block-FP8 linear",
+   "url": "https://github.com/vllm-project/vllm/pull/69778",
+   "mergedAt": "2026-11-28T00:32:34Z",
+   "author": "Johnsonms",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 69995,
+   "title": "[Bugfix][Transformers backend] Apply checkpoint converters to the renamed weights",
+   "url": "https://github.com/vllm-project/vllm/pull/69995",
+   "mergedAt": "2026-11-28T00:22:19Z",
+   "author": "lucamotz",
+   "mergedBy": "taneem-ibrahim",
+   "force_merged": false
+  },
+  {
+   "number": 70355,
+   "title": "[CI] Skip the MoE entry cleanup after tests that skipped themselves",
+   "url": "https://github.com/vllm-project/vllm/pull/70355",
+   "mergedAt": "2026-11-28T00:09:45Z",
+   "author": "stefankoncarevic",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 70412,
+   "title": "[CI] Make the DGX Spark MoE Kernels step optional",
+   "url": "https://github.com/vllm-project/vllm/pull/70412",
+   "mergedAt": "2026-11-28T00:01:50Z",
+   "author": "mgoin",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 70234,
+   "title": "[Bugfix][Attention] Use Triton for Gemma 4 batch invariance",
+   "url": "https://github.com/vllm-project/vllm/pull/70234",
+   "mergedAt": "2026-11-27T22:49:28Z",
+   "author": "HangruiCao2000",
+   "mergedBy": "yewentao256",
+   "force_merged": false
+  },
+  {
+   "number": 69603,
+   "title": "[ROCm][CI] Bound the logprob shift in the per-token-head KV accuracy test; run all prompts for int4",
+   "url": "https://github.com/vllm-project/vllm/pull/69603",
+   "mergedAt": "2026-11-27T22:47:54Z",
+   "author": "gchinora",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 67274,
+   "title": "[Bugfix][Docker] Keep vLLM's OpenTelemetry versions when installing KV connectors",
+   "url": "https://github.com/vllm-project/vllm/pull/67274",
+   "mergedAt": "2026-11-27T22:29:22Z",
+   "author": "YaashuDave",
+   "mergedBy": "arpera",
+   "force_merged": false
+  },
+  {
+   "number": 70160,
+   "title": "[Perf][Qwen4Exp] Add SM100 tcgen05 fused HC down+inject+SiLU kernel",
+   "url": "https://github.com/vllm-project/vllm/pull/70160",
+   "mergedAt": "2026-11-27T22:02:17Z",
+   "author": "gau-nernst",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 70277,
+   "title": "[Bugfix][CuTe DSL] Use inline PTX in cute_utils.mbarrier",
+   "url": "https://github.com/vllm-project/vllm/pull/70277",
+   "mergedAt": "2026-11-27T21:00:33Z",
+   "author": "TorinLi",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 62536,
+   "title": "[ROCm] Update ROCm to 10.1 and MORI to v1.2.4 and amd-smi fixes",
+   "url": "https://github.com/vllm-project/vllm/pull/62536",
+   "mergedAt": "2026-11-27T20:57:36Z",
+   "author": "rasmith",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 58375,
+   "title": "Add Mooncake EP all-to-all backend",
+   "url": "https://github.com/vllm-project/vllm/pull/58375",
+   "mergedAt": "2026-11-27T20:43:00Z",
+   "author": "UNIDY2002",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 69666,
+   "title": "[Bugfix] Use the public Gluon reinterpret API for Inkling 2",
+   "url": "https://github.com/vllm-project/vllm/pull/69666",
+   "mergedAt": "2026-11-27T19:17:18Z",
+   "author": "nv-fszarwacki",
+   "mergedBy": "arpera",
+   "force_merged": false
+  },
+  {
+   "number": 70020,
+   "title": "[Bugfix] Correct /v1/decisions score probabilities",
+   "url": "https://github.com/vllm-project/vllm/pull/70020",
+   "mergedAt": "2026-11-27T18:02:28Z",
+   "author": "taneem-ibrahim",
+   "mergedBy": "taneem-ibrahim",
+   "force_merged": false
+  },
+  {
+   "number": 70036,
+   "title": "[MyPy][7/N] Enforce mypy for remaining standalone test directories",
+   "url": "https://github.com/vllm-project/vllm/pull/70036",
+   "mergedAt": "2026-11-27T17:53:31Z",
+   "author": "luyixiao95",
+   "mergedBy": "hmellor",
+   "force_merged": false
+  },
+  {
+   "number": 70374,
+   "title": "[Misc] Move Hugging Face references from `vllm-project` to `vllm` org",
+   "url": "https://github.com/vllm-project/vllm/pull/70374",
+   "mergedAt": "2026-11-27T17:48:37Z",
+   "author": "hmellor",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 51621,
+   "title": "[Misc] Remove stale level reference from CompilationConfig validator",
+   "url": "https://github.com/vllm-project/vllm/pull/51621",
+   "mergedAt": "2026-11-27T17:46:26Z",
+   "author": "UgaTheDev",
+   "mergedBy": "hmellor",
+   "force_merged": false
+  },
   {
    "number": 65427,
    "title": "[Kernel][Perf] Do not split rows no longer than k in `top_k_per_row_decode`",
@@ -213,7 +546,7 @@
   },
   {
    "number": 69064,
-   "title": "[Bug][Spec Decode] Enable VLM hidden states extraction",
+   "title": "[Feature][Spec Decode] Enable VLM hidden states extraction",
    "url": "https://github.com/vllm-project/vllm/pull/69064",
    "mergedAt": "2026-11-27T09:16:53Z",
    "author": "HangruiCao2000",
@@ -83962,429 +84295,6 @@
    "url": "https://github.com/vllm-project/vllm/pull/38445",
    "mergedAt": "2026-05-30T01:28:35Z",
    "author": "jeejeelee",
-   "mergedBy": "ywang96",
-   "force_merged": false
-  },
-  {
-   "number": 44033,
-   "title": "Revert \"[MoE Refactor] Migrate MoeWNA16Method quantization to MK orac\u2026",
-   "url": "https://github.com/vllm-project/vllm/pull/44033",
-   "mergedAt": "2026-05-29T23:45:30Z",
-   "author": "bnellnm",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 43974,
-   "title": "[CI] Fix smoke test step key to bypass block gate",
-   "url": "https://github.com/vllm-project/vllm/pull/43974",
-   "mergedAt": "2026-05-29T23:28:32Z",
-   "author": "khluu",
-   "mergedBy": "khluu",
-   "force_merged": false
-  },
-  {
-   "number": 44023,
-   "title": "[CI] Remove duplicate Harmony test coverage",
-   "url": "https://github.com/vllm-project/vllm/pull/44023",
-   "mergedAt": "2026-05-29T22:52:47Z",
-   "author": "sfeng33",
-   "mergedBy": "sfeng33",
-   "force_merged": false
-  },
-  {
-   "number": 43108,
-   "title": "[MoE Refactor] Remove supports_expert_map",
-   "url": "https://github.com/vllm-project/vllm/pull/43108",
-   "mergedAt": "2026-05-29T21:26:56Z",
-   "author": "bnellnm",
-   "mergedBy": "robertgshaw2-redhat",
-   "force_merged": false
-  },
-  {
-   "number": 42647,
-   "title": "[MoE Refactor] Migrate MoeWNA16Method quantization to MK oracle",
-   "url": "https://github.com/vllm-project/vllm/pull/42647",
-   "mergedAt": "2026-05-29T21:19:31Z",
-   "author": "bnellnm",
-   "mergedBy": "robertgshaw2-redhat",
-   "force_merged": false
-  },
-  {
-   "number": 44009,
-   "title": "[Frontend] Clean up stop_token_ids override for Harmony",
-   "url": "https://github.com/vllm-project/vllm/pull/44009",
-   "mergedAt": "2026-05-29T20:28:06Z",
-   "author": "yzong-rh",
-   "mergedBy": "sfeng33",
-   "force_merged": false
-  },
-  {
-   "number": 43346,
-   "title": "[Metrics] Exclude KV transfer tokens from iteration_tokens_total",
-   "url": "https://github.com/vllm-project/vllm/pull/43346",
-   "mergedAt": "2026-05-29T19:56:44Z",
-   "author": "tlrmchlsmth",
-   "mergedBy": "tlrmchlsmth",
-   "force_merged": false
-  },
-  {
-   "number": 43688,
-   "title": "[Feature] SSL support for dp supervisor",
-   "url": "https://github.com/vllm-project/vllm/pull/43688",
-   "mergedAt": "2026-05-29T19:28:12Z",
-   "author": "yewentao256",
-   "mergedBy": "yewentao256",
-   "force_merged": false
-  },
-  {
-   "number": 44019,
-   "title": "Add @khluu to CODEOWNERS",
-   "url": "https://github.com/vllm-project/vllm/pull/44019",
-   "mergedAt": "2026-05-29T19:24:30Z",
-   "author": "khluu",
-   "mergedBy": "simon-mo",
-   "force_merged": false
-  },
-  {
-   "number": 44011,
-   "title": "[CI] Remove redundant test_chat_with_tool_reasoning.py",
-   "url": "https://github.com/vllm-project/vllm/pull/44011",
-   "mergedAt": "2026-05-29T19:23:56Z",
-   "author": "sfeng33",
-   "mergedBy": "sfeng33",
-   "force_merged": false
-  },
-  {
-   "number": 43971,
-   "title": "[CI] Make Model Executor test hangs fail fast with a traceback",
-   "url": "https://github.com/vllm-project/vllm/pull/43971",
-   "mergedAt": "2026-05-29T18:58:25Z",
-   "author": "khluu",
-   "mergedBy": "njhill",
-   "force_merged": false
-  },
-  {
-   "number": 44005,
-   "title": "[Bug] Fix torch device issue for MOE permute",
-   "url": "https://github.com/vllm-project/vllm/pull/44005",
-   "mergedAt": "2026-05-29T18:55:01Z",
-   "author": "yewentao256",
-   "mergedBy": "mgoin",
-   "force_merged": false
-  },
-  {
-   "number": 43998,
-   "title": "[Bugfix] Fix Ray placement group allocation with grouped nodes",
-   "url": "https://github.com/vllm-project/vllm/pull/43998",
-   "mergedAt": "2026-05-29T18:51:05Z",
-   "author": "czhu-cohere",
-   "mergedBy": "mgoin",
-   "force_merged": false
-  },
-  {
-   "number": 43988,
-   "title": "[Bugfix] Use storage_block_size in KV cache reshape for compressed specs (DeepSeek V4)",
-   "url": "https://github.com/vllm-project/vllm/pull/43988",
-   "mergedAt": "2026-05-29T18:14:25Z",
-   "author": "zixi-qi",
-   "mergedBy": "njhill",
-   "force_merged": false
-  },
-  {
-   "number": 43219,
-   "title": "[EPLB] Make async EPLB default",
-   "url": "https://github.com/vllm-project/vllm/pull/43219",
-   "mergedAt": "2026-05-29T18:07:17Z",
-   "author": "ilmarkov",
-   "mergedBy": "tlrmchlsmth",
-   "force_merged": false
-  },
-  {
-   "number": 42553,
-   "title": "[MoE Refactor] WNA16 MoE backend selection into oracle module",
-   "url": "https://github.com/vllm-project/vllm/pull/42553",
-   "mergedAt": "2026-05-29T17:11:18Z",
-   "author": "bnellnm",
-   "mergedBy": "robertgshaw2-redhat",
-   "force_merged": false
-  },
-  {
-   "number": 43616,
-   "title": "[Bugfix] Disable allreduce_rms_fusion when pipeline_parallel_size > 1",
-   "url": "https://github.com/vllm-project/vllm/pull/43616",
-   "mergedAt": "2026-05-29T14:57:44Z",
-   "author": "zixi-qi",
-   "mergedBy": "ZJY0516",
-   "force_merged": false
-  },
-  {
-   "number": 43818,
-   "title": "[Misc] added unit tests for the core pooling methods",
-   "url": "https://github.com/vllm-project/vllm/pull/43818",
-   "mergedAt": "2026-05-29T14:40:32Z",
-   "author": "taneem-ibrahim",
-   "mergedBy": "noooop",
-   "force_merged": false
-  },
-  {
-   "number": 43922,
-   "title": "docs: clarify ITL acronym in optimization docs",
-   "url": "https://github.com/vllm-project/vllm/pull/43922",
-   "mergedAt": "2026-05-29T14:40:06Z",
-   "author": "chunyang-wen",
-   "mergedBy": "hmellor",
-   "force_merged": false
-  },
-  {
-   "number": 43857,
-   "title": "Add vLLM library info to Hugging Face Hub requests",
-   "url": "https://github.com/vllm-project/vllm/pull/43857",
-   "mergedAt": "2026-05-29T14:04:59Z",
-   "author": "Wauplin",
-   "mergedBy": "hmellor",
-   "force_merged": false
-  },
-  {
-   "number": 43977,
-   "title": "[Bugfix][CPU] Remove invalid extra deps",
-   "url": "https://github.com/vllm-project/vllm/pull/43977",
-   "mergedAt": "2026-05-29T14:02:09Z",
-   "author": "bigPYJ1151",
-   "mergedBy": "bigPYJ1151",
-   "force_merged": false
-  },
-  {
-   "number": 43972,
-   "title": "Skip docs build if PR doesn't affect docs",
-   "url": "https://github.com/vllm-project/vllm/pull/43972",
-   "mergedAt": "2026-05-29T12:09:53Z",
-   "author": "hmellor",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 43961,
-   "title": "[Bugfix] Corrupted MLA + linear attention",
-   "url": "https://github.com/vllm-project/vllm/pull/43961",
-   "mergedAt": "2026-05-29T12:00:52Z",
-   "author": "gau-nernst",
-   "mergedBy": "vadiklyutiy",
-   "force_merged": false
-  },
-  {
-   "number": 42982,
-   "title": "[ROCm][Perf] DSv3.2 MI355X TP4 decode-step orchestration cleanup (3 micro-opts)",
-   "url": "https://github.com/vllm-project/vllm/pull/42982",
-   "mergedAt": "2026-05-29T11:26:57Z",
-   "author": "frida-andersson",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 42595,
-   "title": "[Bugfix] [ROCm] [DSV4] Fix AITER MXFP4 MoE weight loading and shuffle\u2026",
-   "url": "https://github.com/vllm-project/vllm/pull/42595",
-   "mergedAt": "2026-05-29T11:08:34Z",
-   "author": "MHYangAMD",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 41394,
-   "title": "[Kernel][ROCm] Native W4A16 kernel for AMD RDNA3 (gfx1100) \u2014 fp16 + bf16",
-   "url": "https://github.com/vllm-project/vllm/pull/41394",
-   "mergedAt": "2026-05-29T11:04:41Z",
-   "author": "JartX",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 37622,
-   "title": "[Bugfix] Fix Step3 pipeline parallel KeyError for residual tensor",
-   "url": "https://github.com/vllm-project/vllm/pull/37622",
-   "mergedAt": "2026-05-29T10:04:02Z",
-   "author": "JMonde",
-   "mergedBy": "jeejeelee",
-   "force_merged": false
-  },
-  {
-   "number": 43871,
-   "title": "[CI] Nixl+SimpleCPUOffloadingConnector unit tests",
-   "url": "https://github.com/vllm-project/vllm/pull/43871",
-   "mergedAt": "2026-05-29T09:40:42Z",
-   "author": "NickLucche",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 43565,
-   "title": "[XPU] support MTP of gdn attention",
-   "url": "https://github.com/vllm-project/vllm/pull/43565",
-   "mergedAt": "2026-05-29T09:10:25Z",
-   "author": "mayuyuace",
-   "mergedBy": "jikunshang",
-   "force_merged": false
-  },
-  {
-   "number": 43703,
-   "title": "[CI][ROCm] Don't skip MoRI-IO Connector tests",
-   "url": "https://github.com/vllm-project/vllm/pull/43703",
-   "mergedAt": "2026-05-29T09:06:24Z",
-   "author": "simondanielsson",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 43947,
-   "title": "[XPU] fix xpu install document triton-xpu version",
-   "url": "https://github.com/vllm-project/vllm/pull/43947",
-   "mergedAt": "2026-05-29T09:05:13Z",
-   "author": "jikunshang",
-   "mergedBy": "jikunshang",
-   "force_merged": false
-  },
-  {
-   "number": 43945,
-   "title": "[ROCm][CI] Fix AITER unified attention for encoder-decoder cross-attention",
-   "url": "https://github.com/vllm-project/vllm/pull/43945",
-   "mergedAt": "2026-05-29T08:43:39Z",
-   "author": "AndreasKaratzas",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 43761,
-   "title": "[Frontend]Responses API supports chat_template_kwargs",
-   "url": "https://github.com/vllm-project/vllm/pull/43761",
-   "mergedAt": "2026-05-29T07:58:20Z",
-   "author": "chaunceyjiang",
-   "mergedBy": "chaunceyjiang",
-   "force_merged": false
-  },
-  {
-   "number": 43898,
-   "title": "[ROCm][DSv4] Remove device pipeline stall in sparse attention",
-   "url": "https://github.com/vllm-project/vllm/pull/43898",
-   "mergedAt": "2026-05-29T07:42:40Z",
-   "author": "kliuae",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 43633,
-   "title": "[CPU Backend] CPU top-k and top-p sampling kernels using Triton",
-   "url": "https://github.com/vllm-project/vllm/pull/43633",
-   "mergedAt": "2026-05-29T07:02:39Z",
-   "author": "tianmu-li",
-   "mergedBy": "bigPYJ1151",
-   "force_merged": false
-  },
-  {
-   "number": 42822,
-   "title": "add gelu_tanh to xpu moe backend supported activations",
-   "url": "https://github.com/vllm-project/vllm/pull/42822",
-   "mergedAt": "2026-05-29T06:37:21Z",
-   "author": "yintong-lu",
-   "mergedBy": "jikunshang",
-   "force_merged": false
-  },
-  {
-   "number": 43712,
-   "title": "[CI] Separate non-root smoke tests from image build step",
-   "url": "https://github.com/vllm-project/vllm/pull/43712",
-   "mergedAt": "2026-05-29T06:34:16Z",
-   "author": "khluu",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 43717,
-   "title": "[9/n] Migrate attention and cache kernels to torch stable ABI (continued) ",
-   "url": "https://github.com/vllm-project/vllm/pull/43717",
-   "mergedAt": "2026-05-29T04:44:46Z",
-   "author": "cleonard530",
-   "mergedBy": "Harry-Chen",
-   "force_merged": false
-  },
-  {
-   "number": 43234,
-   "title": "[Refactor] Remove dead code",
-   "url": "https://github.com/vllm-project/vllm/pull/43234",
-   "mergedAt": "2026-05-29T04:29:56Z",
-   "author": "yewentao256",
-   "mergedBy": "yewentao256",
-   "force_merged": false
-  },
-  {
-   "number": 43797,
-   "title": "[kv_offload] Skip decode-phase blocks in CPU offload",
-   "url": "https://github.com/vllm-project/vllm/pull/43797",
-   "mergedAt": "2026-05-29T03:39:43Z",
-   "author": "Etelis",
-   "mergedBy": "orozery",
-   "force_merged": false
-  },
-  {
-   "number": 43277,
-   "title": "[XPU] add scale transpose to prepare_fp8_moe_layer_for_xpu and bump up kernels",
-   "url": "https://github.com/vllm-project/vllm/pull/43277",
-   "mergedAt": "2026-05-29T03:22:52Z",
-   "author": "mayuyuace",
-   "mergedBy": "jikunshang",
-   "force_merged": false
-  },
-  {
-   "number": 42288,
-   "title": "Adjust design around encoder_cudagraph_forward",
-   "url": "https://github.com/vllm-project/vllm/pull/42288",
-   "mergedAt": "2026-05-29T03:02:53Z",
-   "author": "wdhongtw",
-   "mergedBy": "Isotr0py",
-   "force_merged": false
-  },
-  {
-   "number": 43575,
-   "title": "[feat] add GlmgaProcessor specific logits in `glm4_1v.py`",
-   "url": "https://github.com/vllm-project/vllm/pull/43575",
-   "mergedAt": "2026-05-29T02:56:03Z",
-   "author": "JaredforReal",
-   "mergedBy": "Isotr0py",
-   "force_merged": false
-  },
-  {
-   "number": 43905,
-   "title": "[DSv4] Move mHC tilelang kernels & Don't use CustomOP in dsv4/nvidia",
-   "url": "https://github.com/vllm-project/vllm/pull/43905",
-   "mergedAt": "2026-05-29T02:25:02Z",
-   "author": "WoosukKwon",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 43270,
-   "title": "[Misc][NUMA] Auto-bind to PCT priority cores on DGX B300 + widen EngineCore across shard NUMA nodes",
-   "url": "https://github.com/vllm-project/vllm/pull/43270",
-   "mergedAt": "2026-05-29T02:07:44Z",
-   "author": "vadiklyutiy",
-   "mergedBy": "Harry-Chen",
-   "force_merged": false
-  },
-  {
-   "number": 43854,
-   "title": "[Rust Frontend] Add `/version` endpoint using engine-reported value",
-   "url": "https://github.com/vllm-project/vllm/pull/43854",
-   "mergedAt": "2026-05-29T00:32:27Z",
-   "author": "BugenZhao",
-   "mergedBy": "njhill",
-   "force_merged": false
-  },
-  {
-   "number": 43859,
-   "title": "[Model]Support Step-3.7-Flash",
-   "url": "https://github.com/vllm-project/vllm/pull/43859",
-   "mergedAt": "2026-05-29T00:01:48Z",
-   "author": "ltd0924",
    "mergedBy": "ywang96",
    "force_merged": false
   }

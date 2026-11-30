@@ -1,9 +1,549 @@
 {
- "generated_at": "2026-11-29T15:39:11Z",
+ "generated_at": "2026-11-30T19:20:42Z",
  "repo": "vllm-project/vllm",
  "force_merge_login": "vllm-bot",
- "window_start": "2026-05-31",
+ "window_start": "2026-06-01",
  "records": [
+  {
+   "number": 70342,
+   "title": "[Model] Inkling2: support batch-sharded sampling",
+   "url": "https://github.com/vllm-project/vllm/pull/70342",
+   "mergedAt": "2026-11-30T19:08:35Z",
+   "author": "simon-veitner-redhat",
+   "mergedBy": "MatthewBonanni",
+   "force_merged": false
+  },
+  {
+   "number": 61336,
+   "title": "[Bugfix][Kernel] MXFP4 cutlass MoE: fix experts quant out-of-bounds read for expert counts not divisible by 4 or 16",
+   "url": "https://github.com/vllm-project/vllm/pull/61336",
+   "mergedAt": "2026-11-30T18:45:48Z",
+   "author": "jlqibm",
+   "mergedBy": "tlrmchlsmth",
+   "force_merged": false
+  },
+  {
+   "number": 70397,
+   "title": "[Bugfix][Multimodal] Preserve dtype promotion when batching tensor fields",
+   "url": "https://github.com/vllm-project/vllm/pull/70397",
+   "mergedAt": "2026-11-30T18:39:26Z",
+   "author": "LTX129",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 67515,
+   "title": "[Bugfix][Spec Decode] Isolate Mistral EAGLE draft configuration",
+   "url": "https://github.com/vllm-project/vllm/pull/67515",
+   "mergedAt": "2026-11-30T18:16:43Z",
+   "author": "sragrawal",
+   "mergedBy": "benchislett",
+   "force_merged": false
+  },
+  {
+   "number": 70646,
+   "title": "[Bugfix][Frontend] Support image_pil chat content in MistralTokenizer",
+   "url": "https://github.com/vllm-project/vllm/pull/70646",
+   "mergedAt": "2026-11-30T18:04:54Z",
+   "author": "IshaGarg1103",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 70859,
+   "title": "[ROCm][Bugfix] Fix RDNA4 Octave build with a GCC host compiler",
+   "url": "https://github.com/vllm-project/vllm/pull/70859",
+   "mergedAt": "2026-11-30T18:04:43Z",
+   "author": "micah-wil",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 70224,
+   "title": "[Rust Frontend] Add `GrpcLlm`",
+   "url": "https://github.com/vllm-project/vllm/pull/70224",
+   "mergedAt": "2026-11-30T17:10:09Z",
+   "author": "sagearc",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70228,
+   "title": "[Rust Frontend] Build ServerConfig before choosing the LLM",
+   "url": "https://github.com/vllm-project/vllm/pull/70228",
+   "mergedAt": "2026-11-30T17:10:08Z",
+   "author": "sagearc",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70226,
+   "title": "[Rust Frontend] Make LlmInfo.fingerprint optional",
+   "url": "https://github.com/vllm-project/vllm/pull/70226",
+   "mergedAt": "2026-11-30T17:10:06Z",
+   "author": "sagearc",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70792,
+   "title": "[Bugfix] Force spawn in a process forked from one with CUDA initialized",
+   "url": "https://github.com/vllm-project/vllm/pull/70792",
+   "mergedAt": "2026-11-30T16:59:34Z",
+   "author": "khluu",
+   "mergedBy": "hmellor",
+   "force_merged": false
+  },
+  {
+   "number": 68988,
+   "title": "[Bugfix][Rust Frontend] Cap batched completion prompts at VLLM_MAX_COMPLETION_PROMPTS, like Python",
+   "url": "https://github.com/vllm-project/vllm/pull/68988",
+   "mergedAt": "2026-11-30T16:56:22Z",
+   "author": "Pushkal-Gupta",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70198,
+   "title": "Title: [Test] Fix Kimi MLA TokenSpeed comparison capacity on Rubin",
+   "url": "https://github.com/vllm-project/vllm/pull/70198",
+   "mergedAt": "2026-11-30T16:28:07Z",
+   "author": "johncalesp",
+   "mergedBy": "wzhao18",
+   "force_merged": false
+  },
+  {
+   "number": 70435,
+   "title": "[Bugfix][MLA] Return fp32 decode LSE from TRITON_MLA",
+   "url": "https://github.com/vllm-project/vllm/pull/70435",
+   "mergedAt": "2026-11-30T15:54:10Z",
+   "author": "PCTEJA",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 67859,
+   "title": "[Bugfix] Run FlexAttention on hybrid models with large KV blocks",
+   "url": "https://github.com/vllm-project/vllm/pull/67859",
+   "mergedAt": "2026-11-30T15:38:29Z",
+   "author": "ldkhang1201",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70800,
+   "title": "[Model] Remove `JinaEmbeddingsV5Model` and the `jina_task` override",
+   "url": "https://github.com/vllm-project/vllm/pull/70800",
+   "mergedAt": "2026-11-30T15:36:06Z",
+   "author": "hmellor",
+   "mergedBy": "hmellor",
+   "force_merged": false
+  },
+  {
+   "number": 70489,
+   "title": "[Bugfix][Rust Frontend] Keep dotted Kimi K2 tool names whole, like Python",
+   "url": "https://github.com/vllm-project/vllm/pull/70489",
+   "mergedAt": "2026-11-30T15:33:55Z",
+   "author": "Pushkal-Gupta",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 70493,
+   "title": "[Bugfix][Rust Frontend] Reject Responses max_output_tokens above max_model_len, like Python",
+   "url": "https://github.com/vllm-project/vllm/pull/70493",
+   "mergedAt": "2026-11-30T15:32:59Z",
+   "author": "Pushkal-Gupta",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 56350,
+   "title": "[CI/Build] Broaden model-family labeling and add regression checks",
+   "url": "https://github.com/vllm-project/vllm/pull/56350",
+   "mergedAt": "2026-11-30T14:20:08Z",
+   "author": "jcotant-inferact",
+   "mergedBy": "hmellor",
+   "force_merged": false
+  },
+  {
+   "number": 70825,
+   "title": "[Misc] Narrow @aoshen02 frontend CODEOWNERS to RL generate paths",
+   "url": "https://github.com/vllm-project/vllm/pull/70825",
+   "mergedAt": "2026-11-30T13:54:48Z",
+   "author": "aoshen02",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 70822,
+   "title": "[Docs] Clarify reviewer review-request routing via CODEOWNERS",
+   "url": "https://github.com/vllm-project/vllm/pull/70822",
+   "mergedAt": "2026-11-30T13:53:22Z",
+   "author": "aoshen02",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 66923,
+   "title": "[Docs][Multimodal] Point the UUID docs at the security guidance and fix a stale note",
+   "url": "https://github.com/vllm-project/vllm/pull/66923",
+   "mergedAt": "2026-11-30T13:39:09Z",
+   "author": "Eliaaazzz",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 70610,
+   "title": "[Bugfix][Config] Apply GQA/MQA DCP TP checks only when DCP > PCP",
+   "url": "https://github.com/vllm-project/vllm/pull/70610",
+   "mergedAt": "2026-11-30T13:22:23Z",
+   "author": "pisceskkk",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 68476,
+   "title": "[2/4][Rust Frontend] Add basic shm mm cache support",
+   "url": "https://github.com/vllm-project/vllm/pull/68476",
+   "mergedAt": "2026-11-30T12:57:33Z",
+   "author": "Isotr0py",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 65783,
+   "title": "[Bugfix][MM] Do not offer cuDNN FP8 ViT attention on SM 12x",
+   "url": "https://github.com/vllm-project/vllm/pull/65783",
+   "mergedAt": "2026-11-30T12:41:22Z",
+   "author": "hclsys",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70814,
+   "title": "[Recipe] Beam 1.0: add Iris Cyber Probe and Content Guard",
+   "url": "https://github.com/vllm-project/vllm/pull/70814",
+   "mergedAt": "2026-11-30T12:30:28Z",
+   "author": "esmeetu",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 69826,
+   "title": "[XPU][MoE][GDN]  bump up kernel to 0.1.18 and change API interface",
+   "url": "https://github.com/vllm-project/vllm/pull/69826",
+   "mergedAt": "2026-11-30T12:27:28Z",
+   "author": "xinyu-intel",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 69540,
+   "title": "[KV Offload] Remove O(n) heap compaction stalls in CPU LRU policy",
+   "url": "https://github.com/vllm-project/vllm/pull/69540",
+   "mergedAt": "2026-11-30T12:24:39Z",
+   "author": "dorado269",
+   "mergedBy": "shen-shanshan",
+   "force_merged": false
+  },
+  {
+   "number": 70190,
+   "title": "[Refactor][MRV2] Remove the unused warmup flag and separate graph warmup",
+   "url": "https://github.com/vllm-project/vllm/pull/70190",
+   "mergedAt": "2026-11-30T12:22:35Z",
+   "author": "yiz-liu",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 69939,
+   "title": "[Security] Bound scoring text before tokenization",
+   "url": "https://github.com/vllm-project/vllm/pull/69939",
+   "mergedAt": "2026-11-30T12:22:19Z",
+   "author": "jperezdealgaba",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 70748,
+   "title": "[Benchmark][Rust] Support `--prompt-token-ids` for the speed-bench dataset",
+   "url": "https://github.com/vllm-project/vllm/pull/70748",
+   "mergedAt": "2026-11-30T11:02:27Z",
+   "author": "gau-nernst",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 70179,
+   "title": "[Quantization] Forward pre-processed support for INC FP8",
+   "url": "https://github.com/vllm-project/vllm/pull/70179",
+   "mergedAt": "2026-11-30T10:55:03Z",
+   "author": "UNIDY2002",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 65894,
+   "title": "[Docs] Prepare PaddleOCR-VL recipe for the Ascend owner overlay",
+   "url": "https://github.com/vllm-project/vllm/pull/65894",
+   "mergedAt": "2026-11-30T10:12:00Z",
+   "author": "Miiikuuu",
+   "mergedBy": "esmeetu",
+   "force_merged": false
+  },
+  {
+   "number": 70699,
+   "title": "[Docs] Mark ExampleConnector as testing only",
+   "url": "https://github.com/vllm-project/vllm/pull/70699",
+   "mergedAt": "2026-11-30T10:10:22Z",
+   "author": "jperezdealgaba",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 63074,
+   "title": "[Model] dots.ocr: support encoder CUDA graph",
+   "url": "https://github.com/vllm-project/vllm/pull/63074",
+   "mergedAt": "2026-11-30T10:05:53Z",
+   "author": "LLBeYourself",
+   "mergedBy": "shen-shanshan",
+   "force_merged": false
+  },
+  {
+   "number": 66200,
+   "title": "[Bugfix] Use 64-bit row offsets in the block-FP8 Triton GEMM",
+   "url": "https://github.com/vllm-project/vllm/pull/66200",
+   "mergedAt": "2026-11-30T09:42:50Z",
+   "author": "waynehacking8",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 63674,
+   "title": "[Feature][ROCm] Add MoRI-IO data transport for the EC CPU connector",
+   "url": "https://github.com/vllm-project/vllm/pull/63674",
+   "mergedAt": "2026-11-30T09:25:18Z",
+   "author": "nitsingh2",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 70075,
+   "title": "[Dependency] Upgrade FlashInfer to 0.7.6",
+   "url": "https://github.com/vllm-project/vllm/pull/70075",
+   "mergedAt": "2026-11-30T09:16:55Z",
+   "author": "amirkl94",
+   "mergedBy": "mgoin",
+   "force_merged": false
+  },
+  {
+   "number": 70738,
+   "title": "[XPU][Docker] Install Python from deadsnakes PPA to match the main Dockerfile",
+   "url": "https://github.com/vllm-project/vllm/pull/70738",
+   "mergedAt": "2026-11-30T09:15:17Z",
+   "author": "mayuyuace",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 70598,
+   "title": "[Recipes][XPU] Fix Qwen3.5 GPTQ-Int4 serving configurations on Intel Arc Pro B70",
+   "url": "https://github.com/vllm-project/vllm/pull/70598",
+   "mergedAt": "2026-11-30T09:13:30Z",
+   "author": "louie-tsai",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 70581,
+   "title": "[Model][Hardware] Inkling 2: enable FP8 (E4M3) KV cache on Ampere and Ada (SM80/SM86/SM89)",
+   "url": "https://github.com/vllm-project/vllm/pull/70581",
+   "mergedAt": "2026-11-30T09:03:14Z",
+   "author": "johnsonshi",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 70664,
+   "title": "[Perf][KDA] Export internal prefill checkpoints for FlashInfer KDA",
+   "url": "https://github.com/vllm-project/vllm/pull/70664",
+   "mergedAt": "2026-11-30T08:12:58Z",
+   "author": "ZJY0516",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 65021,
+   "title": "[Doc][ROCm] Add verified MI300X and MI325X entries to Qwen3.8-27B recipe",
+   "url": "https://github.com/vllm-project/vllm/pull/65021",
+   "mergedAt": "2026-11-30T08:00:48Z",
+   "author": "phambinhfin",
+   "mergedBy": "AndreasKaratzas",
+   "force_merged": false
+  },
+  {
+   "number": 70365,
+   "title": "[EPD] Partition per-video kwargs in the multimodal processor",
+   "url": "https://github.com/vllm-project/vllm/pull/70365",
+   "mergedAt": "2026-11-30T07:56:42Z",
+   "author": "grYe99",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 70522,
+   "title": "[XPU][KV Offload] Allow async_init on XPU",
+   "url": "https://github.com/vllm-project/vllm/pull/70522",
+   "mergedAt": "2026-11-30T07:47:31Z",
+   "author": "chaojun-zhang",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 68598,
+   "title": "[XPU] Enable DSpark batch-sharded sequential sampling",
+   "url": "https://github.com/vllm-project/vllm/pull/68598",
+   "mergedAt": "2026-11-30T07:31:51Z",
+   "author": "yma11",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 70161,
+   "title": "[Quantization] Add pre-processed support for compressed W8A8 INT8",
+   "url": "https://github.com/vllm-project/vllm/pull/70161",
+   "mergedAt": "2026-11-30T07:28:47Z",
+   "author": "UNIDY2002",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70737,
+   "title": "[Rust Frontend] Encode ordinary text with fastokens' own encode_ordinary",
+   "url": "https://github.com/vllm-project/vllm/pull/70737",
+   "mergedAt": "2026-11-30T07:00:45Z",
+   "author": "chenzl25",
+   "mergedBy": "BugenZhao",
+   "force_merged": false
+  },
+  {
+   "number": 69128,
+   "title": "[Tool Parser] Fix MiniCPM5 XML tool calls",
+   "url": "https://github.com/vllm-project/vllm/pull/69128",
+   "mergedAt": "2026-11-30T07:00:33Z",
+   "author": "cyxu0401",
+   "mergedBy": "chaunceyjiang",
+   "force_merged": false
+  },
+  {
+   "number": 65708,
+   "title": "[Triton] Enable tunable BLOCK_SIZEs based on current plarform",
+   "url": "https://github.com/vllm-project/vllm/pull/65708",
+   "mergedAt": "2026-11-30T06:59:24Z",
+   "author": "fadara01",
+   "mergedBy": "bigPYJ1151",
+   "force_merged": false
+  },
+  {
+   "number": 70710,
+   "title": "[Fix] Use current_platform instead of torch.cuda for device abstraction",
+   "url": "https://github.com/vllm-project/vllm/pull/70710",
+   "mergedAt": "2026-11-30T06:52:11Z",
+   "author": "hlin99",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70553,
+   "title": "[Bugfix][Kimi K3] Fix a shared-memory race in the native AttnRes kernel",
+   "url": "https://github.com/vllm-project/vllm/pull/70553",
+   "mergedAt": "2026-11-30T06:42:14Z",
+   "author": "mispa-ms",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 70533,
+   "title": "[Preload][Refactor] Simplify compile-cache bundling and deduplicate atomic writes",
+   "url": "https://github.com/vllm-project/vllm/pull/70533",
+   "mergedAt": "2026-11-30T06:17:48Z",
+   "author": "Isotr0py",
+   "mergedBy": "Isotr0py",
+   "force_merged": false
+  },
+  {
+   "number": 70532,
+   "title": "[Preload][Refactor] Simplify rank placement and launcher readiness",
+   "url": "https://github.com/vllm-project/vllm/pull/70532",
+   "mergedAt": "2026-11-30T06:11:11Z",
+   "author": "Isotr0py",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 58449,
+   "title": "[Spec Decode][Qwen3.8] Enable fused draft metadata updates for the QSA side cache",
+   "url": "https://github.com/vllm-project/vllm/pull/58449",
+   "mergedAt": "2026-11-30T05:46:46Z",
+   "author": "bilikaz",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 70011,
+   "title": "[Frontend][EPD] Allow KV-only decode through Python Generate",
+   "url": "https://github.com/vllm-project/vllm/pull/70011",
+   "mergedAt": "2026-11-30T05:01:11Z",
+   "author": "gty111",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 68635,
+   "title": "[Feature][DP] Make coordinator startup timeout configurable",
+   "url": "https://github.com/vllm-project/vllm/pull/68635",
+   "mergedAt": "2026-11-30T04:49:10Z",
+   "author": "Ronald1995",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 68178,
+   "title": "[KV Offload] Report CPU chunk eviction metrics",
+   "url": "https://github.com/vllm-project/vllm/pull/68178",
+   "mergedAt": "2026-11-30T04:47:43Z",
+   "author": "Etelis",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 70362,
+   "title": "[Cleanup] Remove unused MiniMaxText01 linear attention code",
+   "url": "https://github.com/vllm-project/vllm/pull/70362",
+   "mergedAt": "2026-11-30T04:19:39Z",
+   "author": "ZJY0516",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 69793,
+   "title": "[Bugfix] Reject boolean values for model loader num_threads",
+   "url": "https://github.com/vllm-project/vllm/pull/69793",
+   "mergedAt": "2026-11-30T03:03:25Z",
+   "author": "QRMM",
+   "mergedBy": "yewentao256",
+   "force_merged": false
+  },
+  {
+   "number": 69211,
+   "title": "[Frontend][Responses] Support client-executed tool search",
+   "url": "https://github.com/vllm-project/vllm/pull/69211",
+   "mergedAt": "2026-11-30T02:55:24Z",
+   "author": "YaashuDave",
+   "mergedBy": "chaunceyjiang",
+   "force_merged": false
+  },
   {
    "number": 64722,
    "title": "[ROCm][MoRIIO] Support DCP for decode instance in PD disaggregated serving with MoRI WRITE mode",
@@ -84313,24 +84853,6 @@
    "url": "https://github.com/vllm-project/vllm/pull/36254",
    "mergedAt": "2026-06-01T04:04:12Z",
    "author": "umut-polat",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 44118,
-   "title": "docs: fix MLA attention docstring examples",
-   "url": "https://github.com/vllm-project/vllm/pull/44118",
-   "mergedAt": "2026-05-31T19:28:38Z",
-   "author": "nightcityblade",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 43956,
-   "title": "[CI/Build] Enable Step3p7ForConditionalGeneration testing",
-   "url": "https://github.com/vllm-project/vllm/pull/43956",
-   "mergedAt": "2026-05-31T05:16:12Z",
-   "author": "jeejeelee",
    "mergedBy": "DarkLight1337",
    "force_merged": false
   }

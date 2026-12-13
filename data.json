@@ -1,9 +1,270 @@
 {
- "generated_at": "2026-12-12T22:17:07Z",
+ "generated_at": "2026-12-13T21:43:57Z",
  "repo": "vllm-project/vllm",
  "force_merge_login": "vllm-bot",
- "window_start": "2026-06-13",
+ "window_start": "2026-06-14",
  "records": [
+  {
+   "number": 72380,
+   "title": "[Bugfix][Multimodal] Pass layer prefixes to Molmo2 text model and lm_head",
+   "url": "https://github.com/vllm-project/vllm/pull/72380",
+   "mergedAt": "2026-12-13T20:05:26Z",
+   "author": "Gwatermelon",
+   "mergedBy": "DarkLight1337",
+   "force_merged": false
+  },
+  {
+   "number": 71308,
+   "title": "[KV offload] Don't time CPU offload transfers under Confidential Computing",
+   "url": "https://github.com/vllm-project/vllm/pull/71308",
+   "mergedAt": "2026-12-13T18:01:50Z",
+   "author": "chizuchizu",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73862,
+   "title": "[Bugfix][KV Offload] Don't leave the manager locked after a deferred async load",
+   "url": "https://github.com/vllm-project/vllm/pull/73862",
+   "mergedAt": "2026-12-13T17:08:27Z",
+   "author": "javascript-jones",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73765,
+   "title": "[Bugfix][SleepMode] Isolate post-load runtime state from 'weights' memory pool",
+   "url": "https://github.com/vllm-project/vllm/pull/73765",
+   "mergedAt": "2026-12-13T15:31:44Z",
+   "author": "aoshen02",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 74028,
+   "title": "[Test] Check that hybrid models' packed block size hook is used",
+   "url": "https://github.com/vllm-project/vllm/pull/74028",
+   "mergedAt": "2026-12-13T14:05:31Z",
+   "author": "roigarnettNvidia",
+   "mergedBy": "tomeras91",
+   "force_merged": false
+  },
+  {
+   "number": 67561,
+   "title": "[Bugfix][Multimodal] Hash image decode options for video/jpeg frames",
+   "url": "https://github.com/vllm-project/vllm/pull/67561",
+   "mergedAt": "2026-12-13T13:25:27Z",
+   "author": "deavgprime",
+   "mergedBy": "ZJY0516",
+   "force_merged": false
+  },
+  {
+   "number": 73758,
+   "title": "[CI][Kernel] Avoid ~70 GiB peak VRAM spike in test_cutlass_mla_decode ref_mla",
+   "url": "https://github.com/vllm-project/vllm/pull/73758",
+   "mergedAt": "2026-12-13T11:51:39Z",
+   "author": "khluu",
+   "mergedBy": "khluu",
+   "force_merged": false
+  },
+  {
+   "number": 73835,
+   "title": "[KV Offload] Count CPU-tier KV hint key outcomes",
+   "url": "https://github.com/vllm-project/vllm/pull/73835",
+   "mergedAt": "2026-12-13T11:49:00Z",
+   "author": "sssqqeer",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73777,
+   "title": "[Bugfix][KV Offload] Size a drain's partial store by the chunks it may evict",
+   "url": "https://github.com/vllm-project/vllm/pull/73777",
+   "mergedAt": "2026-12-13T10:38:37Z",
+   "author": "chieh006",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 72527,
+   "title": "[Bugfix][ROCm][Qwen4Exp] Pin the offloaded PLE table at its exact size on ROCm",
+   "url": "https://github.com/vllm-project/vllm/pull/72527",
+   "mergedAt": "2026-12-13T10:30:25Z",
+   "author": "tanpinsiang",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 73369,
+   "title": "[KV Offload] Count CPU-tier KV hint action outcomes",
+   "url": "https://github.com/vllm-project/vllm/pull/73369",
+   "mergedAt": "2026-12-13T09:00:23Z",
+   "author": "evan7ang",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 71301,
+   "title": "[Perf][KV Offload] Take store copies off the host critical path",
+   "url": "https://github.com/vllm-project/vllm/pull/71301",
+   "mergedAt": "2026-12-13T09:00:03Z",
+   "author": "amirfr3",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 56928,
+   "title": "[Bugfix][KV Offload] Derive the namespace cache dtype from the KV cache specs",
+   "url": "https://github.com/vllm-project/vllm/pull/56928",
+   "mergedAt": "2026-12-13T08:40:50Z",
+   "author": "he-yufeng",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73213,
+   "title": "[Bugfix][KV Offload] Match HiSparse's KV layout for non-MLA models in OffloadingConnector",
+   "url": "https://github.com/vllm-project/vllm/pull/73213",
+   "mergedAt": "2026-12-13T08:40:27Z",
+   "author": "javascript-jones",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73351,
+   "title": "[Bugfix][KV Offload] Release prior pending commit when lookup returns zero hits",
+   "url": "https://github.com/vllm-project/vllm/pull/73351",
+   "mergedAt": "2026-12-13T08:04:57Z",
+   "author": "TongLiu678",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 73321,
+   "title": "[KV Cache] Revert #67941: refuse mixed page sizes in a multi-group layer-compact layout",
+   "url": "https://github.com/vllm-project/vllm/pull/73321",
+   "mergedAt": "2026-12-13T07:47:38Z",
+   "author": "roigarnettNvidia",
+   "mergedBy": "tomeras91",
+   "force_merged": false
+  },
+  {
+   "number": 54240,
+   "title": "[KV Connector] Support piecewise prefix loading in MultiConnector",
+   "url": "https://github.com/vllm-project/vllm/pull/54240",
+   "mergedAt": "2026-12-13T07:34:35Z",
+   "author": "z-zanez",
+   "mergedBy": "ivanium",
+   "force_merged": false
+  },
+  {
+   "number": 73919,
+   "title": "[Bugfix][EC] Fix KeyError when a filesystem read lands after an encoder cache reset",
+   "url": "https://github.com/vllm-project/vllm/pull/73919",
+   "mergedAt": "2026-12-13T06:57:25Z",
+   "author": "Wh-tjsxi",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 71778,
+   "title": "[ROCm][Muse Spark] Monokernel: compile launchers once, fail-stop on peer timeouts, lower HM / HA fixed costs",
+   "url": "https://github.com/vllm-project/vllm/pull/71778",
+   "mergedAt": "2026-12-13T06:39:42Z",
+   "author": "mawong-amd",
+   "mergedBy": "Fangzhou-Ai",
+   "force_merged": false
+  },
+  {
+   "number": 68970,
+   "title": "[Bugfix][Model] Skip unbuilt indexer weights in DeepseekV32Model loaders",
+   "url": "https://github.com/vllm-project/vllm/pull/68970",
+   "mergedAt": "2026-12-13T06:21:13Z",
+   "author": "devtyagi3909",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 73381,
+   "title": "[CI][CPU] Avoid deferred PP sampled-token broadcast deadlocks",
+   "url": "https://github.com/vllm-project/vllm/pull/73381",
+   "mergedAt": "2026-12-13T05:35:20Z",
+   "author": "hlin99",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 73945,
+   "title": "[CI] Limit GPU memory requested by the multimodal OOV logprobs test",
+   "url": "https://github.com/vllm-project/vllm/pull/73945",
+   "mergedAt": "2026-12-13T04:42:05Z",
+   "author": "gau-nernst",
+   "mergedBy": "gau-nernst",
+   "force_merged": false
+  },
+  {
+   "number": 69488,
+   "title": "[Feature] Batch invariance for the Qwen GatedDeltaNet (GDN_ATTN) layers",
+   "url": "https://github.com/vllm-project/vllm/pull/69488",
+   "mergedAt": "2026-12-13T04:27:16Z",
+   "author": "bfoing",
+   "mergedBy": "khluu",
+   "force_merged": false
+  },
+  {
+   "number": 71547,
+   "title": "[Bugfix][EC] Count load completion reports from every Ray rank",
+   "url": "https://github.com/vllm-project/vllm/pull/71547",
+   "mergedAt": "2026-12-13T02:46:49Z",
+   "author": "Mike-AI-Agent",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 71548,
+   "title": "[Bugfix][EC] Fall back when a remote encoding exceeds the CPU region",
+   "url": "https://github.com/vllm-project/vllm/pull/71548",
+   "mergedAt": "2026-12-13T02:44:39Z",
+   "author": "Mike-AI-Agent",
+   "mergedBy": "gty111",
+   "force_merged": false
+  },
+  {
+   "number": 73517,
+   "title": "[Kernel] Remove gptq_gemm and ExllamaLinearKernel",
+   "url": "https://github.com/vllm-project/vllm/pull/73517",
+   "mergedAt": "2026-12-12T23:43:42Z",
+   "author": "yewentao256",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 66944,
+   "title": "[Bugfix][RL] Stop sparse weight patches from storing NaN markers",
+   "url": "https://github.com/vllm-project/vllm/pull/66944",
+   "mergedAt": "2026-12-12T23:26:06Z",
+   "author": "saikrn112",
+   "mergedBy": "WoosukKwon",
+   "force_merged": false
+  },
+  {
+   "number": 73753,
+   "title": "[Refactor][KV Connector][Mooncake] Register Store tensors in local layer order",
+   "url": "https://github.com/vllm-project/vllm/pull/73753",
+   "mergedAt": "2026-12-12T22:37:07Z",
+   "author": "ivanium",
+   "mergedBy": "zyongye",
+   "force_merged": false
+  },
+  {
+   "number": 61283,
+   "title": "[Build] Tag wheels cp311-abi3 and look up release wheel URLs in install docs",
+   "url": "https://github.com/vllm-project/vllm/pull/61283",
+   "mergedAt": "2026-12-12T22:17:47Z",
+   "author": "fangchenli",
+   "mergedBy": "WoosukKwon",
+   "force_merged": false
+  },
   {
    "number": 73394,
    "title": "[Bugfix][Frontend] Keep the DP rank on Whisper temperature fallback requests",
@@ -89165,132 +89426,6 @@
    "mergedAt": "2026-06-14T00:26:53Z",
    "author": "functionstackx",
    "mergedBy": "zyongye",
-   "force_merged": false
-  },
-  {
-   "number": 44572,
-   "title": "[Perf] SM90 cutlass fp8 mm supports odd M by swap_ab, 180~290% kernel performance improvement",
-   "url": "https://github.com/vllm-project/vllm/pull/44572",
-   "mergedAt": "2026-06-13T19:05:45Z",
-   "author": "yewentao256",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45468,
-   "title": "[Bugfix] Reject structured outputs for diffusion decoders with a clear error",
-   "url": "https://github.com/vllm-project/vllm/pull/45468",
-   "mergedAt": "2026-06-13T19:04:02Z",
-   "author": "waynehacking8",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45536,
-   "title": "Fix docs build on `main`",
-   "url": "https://github.com/vllm-project/vllm/pull/45536",
-   "mergedAt": "2026-06-13T15:53:23Z",
-   "author": "hmellor",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45252,
-   "title": "[Security] Fix DoS via prompt_embeds on M-RoPE models",
-   "url": "https://github.com/vllm-project/vllm/pull/45252",
-   "mergedAt": "2026-06-13T10:17:39Z",
-   "author": "jperezdealgaba",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 45118,
-   "title": "[Security] Add timeout guard for regex compilation in structured outp\u2026",
-   "url": "https://github.com/vllm-project/vllm/pull/45118",
-   "mergedAt": "2026-06-13T09:52:56Z",
-   "author": "jperezdealgaba",
-   "mergedBy": "hmellor",
-   "force_merged": false
-  },
-  {
-   "number": 45478,
-   "title": "[CI Bug] Fix `ValueError: There is no module or parameter named 'model.vision_tower.vision_model'`",
-   "url": "https://github.com/vllm-project/vllm/pull/45478",
-   "mergedAt": "2026-06-13T09:38:38Z",
-   "author": "yewentao256",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45491,
-   "title": "Treat null completion max_tokens like the default",
-   "url": "https://github.com/vllm-project/vllm/pull/45491",
-   "mergedAt": "2026-06-13T09:34:09Z",
-   "author": "AndreasKaratzas",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 45467,
-   "title": "[Model Runner V2] Fix `openai.InternalServerError: Error code: 500 - 'list index out of range'`",
-   "url": "https://github.com/vllm-project/vllm/pull/45467",
-   "mergedAt": "2026-06-13T08:44:16Z",
-   "author": "yewentao256",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45412,
-   "title": "[Doc] Fix uv dependency resolution failure for setuptools during CPU source builds (x86 & ARM)",
-   "url": "https://github.com/vllm-project/vllm/pull/45412",
-   "mergedAt": "2026-06-13T06:18:58Z",
-   "author": "anony-mous-e",
-   "mergedBy": "bigPYJ1151",
-   "force_merged": false
-  },
-  {
-   "number": 45460,
-   "title": "[Bugfix] Return the tokenizer from maybe_make_thread_pool so it survives pickling",
-   "url": "https://github.com/vllm-project/vllm/pull/45460",
-   "mergedAt": "2026-06-13T06:01:35Z",
-   "author": "waynehacking8",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 43606,
-   "title": "[Render] Add `/derender` endpoints for disaggregated postprocessing",
-   "url": "https://github.com/vllm-project/vllm/pull/43606",
-   "mergedAt": "2026-06-13T05:55:33Z",
-   "author": "hickeyma",
-   "mergedBy": "Isotr0py",
-   "force_merged": false
-  },
-  {
-   "number": 45489,
-   "title": "[CI] Wait for SSL cert refresher events in the test",
-   "url": "https://github.com/vllm-project/vllm/pull/45489",
-   "mergedAt": "2026-06-13T04:57:18Z",
-   "author": "AndreasKaratzas",
-   "mergedBy": "DarkLight1337",
-   "force_merged": false
-  },
-  {
-   "number": 42700,
-   "title": "[Bugfix] Replace deprecated Qwen2VLImageProcessorFast with Qwen2VLImageProcessor",
-   "url": "https://github.com/vllm-project/vllm/pull/42700",
-   "mergedAt": "2026-06-13T04:04:32Z",
-   "author": "abinggo",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 45376,
-   "title": "[Bugfix] Set type/role explicitly in streaming message_start event",
-   "url": "https://github.com/vllm-project/vllm/pull/45376",
-   "mergedAt": "2026-06-13T01:40:50Z",
-   "author": "waynehacking8",
-   "mergedBy": "bbrowning",
    "force_merged": false
   }
  ]

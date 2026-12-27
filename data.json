@@ -1,9 +1,162 @@
 {
- "generated_at": "2026-12-26T13:11:15Z",
+ "generated_at": "2026-12-27T13:25:18Z",
  "repo": "vllm-project/vllm",
  "force_merge_login": "vllm-bot",
- "window_start": "2026-06-27",
+ "window_start": "2026-06-28",
  "records": [
+  {
+   "number": 78175,
+   "title": "[Perf][AuxOutput] Pack Read MR by exact replica sizes",
+   "url": "https://github.com/vllm-project/vllm/pull/78175",
+   "mergedAt": "2026-12-27T09:35:14Z",
+   "author": "aoshen02",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 78146,
+   "title": "[Bugfix][Test] Isolate batch-invariant aux hidden export test",
+   "url": "https://github.com/vllm-project/vllm/pull/78146",
+   "mergedAt": "2026-12-27T08:07:26Z",
+   "author": "njhill",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 77526,
+   "title": "[KV Offload] Preserve decode checkpoints after preemption recovery",
+   "url": "https://github.com/vllm-project/vllm/pull/77526",
+   "mergedAt": "2026-12-27T05:20:54Z",
+   "author": "waizuichougou",
+   "mergedBy": "orozery",
+   "force_merged": false
+  },
+  {
+   "number": 75239,
+   "title": "[MoRIIO] WRITE from a pipeline-parallel TP1 prefill into a TP8+DCP8 decode",
+   "url": "https://github.com/vllm-project/vllm/pull/75239",
+   "mergedAt": "2026-12-27T03:55:17Z",
+   "author": "tjtanaa",
+   "mergedBy": "tjtanaa",
+   "force_merged": false
+  },
+  {
+   "number": 76448,
+   "title": "[Rust Frontend] Match Python's log stream, colors and startup warnings",
+   "url": "https://github.com/vllm-project/vllm/pull/76448",
+   "mergedAt": "2026-12-27T00:03:53Z",
+   "author": "mgoin",
+   "mergedBy": "njhill",
+   "force_merged": false
+  },
+  {
+   "number": 77844,
+   "title": "[XPU][CI] Skip MRV2 mamba prefix cache tests in Intel E2E Core",
+   "url": "https://github.com/vllm-project/vllm/pull/77844",
+   "mergedAt": "2026-12-27T00:02:03Z",
+   "author": "chaojun-zhang",
+   "mergedBy": "jikunshang",
+   "force_merged": false
+  },
+  {
+   "number": 69638,
+   "title": "[Perf][Core] Append each step's detokenized text once",
+   "url": "https://github.com/vllm-project/vllm/pull/69638",
+   "mergedAt": "2026-12-26T23:32:25Z",
+   "author": "vMaroon",
+   "mergedBy": "njhill",
+   "force_merged": false
+  },
+  {
+   "number": 57789,
+   "title": "[Feature][KVEvents] Add state snapshots support",
+   "url": "https://github.com/vllm-project/vllm/pull/57789",
+   "mergedAt": "2026-12-26T22:38:21Z",
+   "author": "vMaroon",
+   "mergedBy": "robertgshaw2-redhat",
+   "force_merged": false
+  },
+  {
+   "number": 72843,
+   "title": "[Bugfix][Mamba] Zero ReplaySSM trackers on detached prefill checkpoints",
+   "url": "https://github.com/vllm-project/vllm/pull/72843",
+   "mergedAt": "2026-12-26T20:22:00Z",
+   "author": "simon-veitner-redhat",
+   "mergedBy": "arpera",
+   "force_merged": false
+  },
+  {
+   "number": 77285,
+   "title": "[Bugfix][RL] Keep CuTe-DSL clamped ReLU2 MoE constants in place across weight reloads",
+   "url": "https://github.com/vllm-project/vllm/pull/77285",
+   "mergedAt": "2026-12-26T17:15:58Z",
+   "author": "mgoin",
+   "mergedBy": "vllm-bot",
+   "force_merged": true
+  },
+  {
+   "number": 76867,
+   "title": "[Bugfix][ROCm][MoE] Keep expert 0's output when a token also selects a zero expert",
+   "url": "https://github.com/vllm-project/vllm/pull/76867",
+   "mergedAt": "2026-12-26T17:15:43Z",
+   "author": "kevinwang-gfx9",
+   "mergedBy": "mgoin",
+   "force_merged": false
+  },
+  {
+   "number": 72178,
+   "title": "[Bugfix][ROCm] Keep HIPBMM FP8 eligible with --linear-backend aiter",
+   "url": "https://github.com/vllm-project/vllm/pull/72178",
+   "mergedAt": "2026-12-26T16:20:12Z",
+   "author": "gwokhou",
+   "mergedBy": "yewentao256",
+   "force_merged": false
+  },
+  {
+   "number": 77771,
+   "title": "[Feature] Export intermediate hidden states through auxiliary objects",
+   "url": "https://github.com/vllm-project/vllm/pull/77771",
+   "mergedAt": "2026-12-26T15:55:49Z",
+   "author": "vx120",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 58013,
+   "title": "[Perf][Attention] FA2: split mixed prefill/decode batches into two calls",
+   "url": "https://github.com/vllm-project/vllm/pull/58013",
+   "mergedAt": "2026-12-26T15:42:14Z",
+   "author": "LiRunGuo",
+   "mergedBy": "yewentao256",
+   "force_merged": false
+  },
+  {
+   "number": 77535,
+   "title": "[Bugfix][RL] Respect host pinning support in auxiliary output copies",
+   "url": "https://github.com/vllm-project/vllm/pull/77535",
+   "mergedAt": "2026-12-26T15:31:28Z",
+   "author": "wangx700",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 78001,
+   "title": "[Bugfix][RL][DSv4] Only record loaded_params when EP rank writes expert shard",
+   "url": "https://github.com/vllm-project/vllm/pull/78001",
+   "mergedAt": "2026-12-26T14:56:14Z",
+   "author": "aoshen02",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
+  {
+   "number": 77968,
+   "title": "[Bugfix][RL][ROCm] Refill amd_kernels handles and derived tensors in place on direct reload",
+   "url": "https://github.com/vllm-project/vllm/pull/77968",
+   "mergedAt": "2026-12-26T14:34:23Z",
+   "author": "aoshen02",
+   "mergedBy": "aoshen02",
+   "force_merged": false
+  },
   {
    "number": 75261,
    "title": "[ROCm][Ergo] moe_router without the expert sort; router and boundary routes up to the amd_kernels entry's rows",
@@ -93593,204 +93746,6 @@
    "mergedAt": "2026-06-28T01:01:45Z",
    "author": "varun-sundar-rabindranath",
    "mergedBy": "tlrmchlsmth",
-   "force_merged": false
-  },
-  {
-   "number": 46928,
-   "title": "[Hardware][AMD][CI] Patch Whisper multi LoRA test to use TRITON_ATTN for now",
-   "url": "https://github.com/vllm-project/vllm/pull/46928",
-   "mergedAt": "2026-06-27T22:30:49Z",
-   "author": "mawong-amd",
-   "mergedBy": "AndreasKaratzas",
-   "force_merged": false
-  },
-  {
-   "number": 46878,
-   "title": "[Model Runner V2][Spec Decode] Use fp32 uniform threshold for acceptance",
-   "url": "https://github.com/vllm-project/vllm/pull/46878",
-   "mergedAt": "2026-06-27T21:09:26Z",
-   "author": "TheEpicDolphin",
-   "mergedBy": "WoosukKwon",
-   "force_merged": false
-  },
-  {
-   "number": 46782,
-   "title": "Fixed chunked embedding aggregation with request-id metadata",
-   "url": "https://github.com/vllm-project/vllm/pull/46782",
-   "mergedAt": "2026-06-27T20:57:47Z",
-   "author": "taneem-ibrahim",
-   "mergedBy": "noooop",
-   "force_merged": false
-  },
-  {
-   "number": 46818,
-   "title": "[Misc] Fix incorrect layer type annotation in Fp8LinearMethod",
-   "url": "https://github.com/vllm-project/vllm/pull/46818",
-   "mergedAt": "2026-06-27T20:23:59Z",
-   "author": "skajre",
-   "mergedBy": "yewentao256",
-   "force_merged": false
-  },
-  {
-   "number": 46927,
-   "title": "[CI Bug] Fix h100 `AssertionError: Cold-start child failed`",
-   "url": "https://github.com/vllm-project/vllm/pull/46927",
-   "mergedAt": "2026-06-27T20:17:34Z",
-   "author": "yewentao256",
-   "mergedBy": "yewentao256",
-   "force_merged": false
-  },
-  {
-   "number": 46915,
-   "title": "[Bugfix][Test] Fix test_flashinfer_cutlass_mxfp4_fused_moe on sm90 (stale weight/scale interleave)",
-   "url": "https://github.com/vllm-project/vllm/pull/46915",
-   "mergedAt": "2026-06-27T18:30:10Z",
-   "author": "wentian-byte",
-   "mergedBy": "yewentao256",
-   "force_merged": false
-  },
-  {
-   "number": 46474,
-   "title": "[ROCm][Perf] Fused shared expert for Minimax M3",
-   "url": "https://github.com/vllm-project/vllm/pull/46474",
-   "mergedAt": "2026-06-27T12:34:18Z",
-   "author": "Fangzhou-Ai",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 46184,
-   "title": "[ROCm][Perf] Use flydsl moe with Minimax-M3 mxfp8 weights on gfx950 and implemented moe-backend selection",
-   "url": "https://github.com/vllm-project/vllm/pull/46184",
-   "mergedAt": "2026-06-27T10:22:58Z",
-   "author": "hongxiayang",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 46905,
-   "title": "[ROCm][CI] Move remaining mi250_2 tests out of the MI250 queue",
-   "url": "https://github.com/vllm-project/vllm/pull/46905",
-   "mergedAt": "2026-06-27T09:08:54Z",
-   "author": "AndreasKaratzas",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 46891,
-   "title": "[ROCm][CI] Add TRITON_ATTN score absolute tolerance floor",
-   "url": "https://github.com/vllm-project/vllm/pull/46891",
-   "mergedAt": "2026-06-27T06:35:50Z",
-   "author": "peizhang56",
-   "mergedBy": "noooop",
-   "force_merged": false
-  },
-  {
-   "number": 46862,
-   "title": "[GLM5.2 Perf] `fused_indexer_q_rope_quant` triton kernel, 1.9% ~ 3.3% E2E Throughput improvement.",
-   "url": "https://github.com/vllm-project/vllm/pull/46862",
-   "mergedAt": "2026-06-27T05:16:20Z",
-   "author": "yewentao256",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 46775,
-   "title": "[CLI] Add flag to print TTFT and TPS in `vllm chat`",
-   "url": "https://github.com/vllm-project/vllm/pull/46775",
-   "mergedAt": "2026-06-27T05:15:11Z",
-   "author": "benchislett",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 44551,
-   "title": "fix: Correct reasoning-end detection for prompt history",
-   "url": "https://github.com/vllm-project/vllm/pull/44551",
-   "mergedAt": "2026-06-27T05:15:07Z",
-   "author": "jasonozuzu-cohere",
-   "mergedBy": "vllm-bot",
-   "force_merged": true
-  },
-  {
-   "number": 46409,
-   "title": "[ROCm][CI]Fix test_concat_and_cache_mla_rope_fused on ROCm",
-   "url": "https://github.com/vllm-project/vllm/pull/46409",
-   "mergedAt": "2026-06-27T04:38:13Z",
-   "author": "divakar-amd",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 45924,
-   "title": "[MoE Backend] add HPC-Ops MoE backend",
-   "url": "https://github.com/vllm-project/vllm/pull/45924",
-   "mergedAt": "2026-06-27T03:18:07Z",
-   "author": "thisjiang",
-   "mergedBy": "youkaichao",
-   "force_merged": false
-  },
-  {
-   "number": 46758,
-   "title": "[ROCm][CI TG] refactor and fix deepep_moe test group",
-   "url": "https://github.com/vllm-project/vllm/pull/46758",
-   "mergedAt": "2026-06-27T02:45:23Z",
-   "author": "divakar-amd",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 46658,
-   "title": "[ROCm][CI] Relax fused layernorm quant test tolerances for one-ULP outliers",
-   "url": "https://github.com/vllm-project/vllm/pull/46658",
-   "mergedAt": "2026-06-27T02:44:29Z",
-   "author": "divakar-amd",
-   "mergedBy": "tjtanaa",
-   "force_merged": false
-  },
-  {
-   "number": 44984,
-   "title": "fix(docker): eliminate race conditions in shared buildkit cache mounts",
-   "url": "https://github.com/vllm-project/vllm/pull/44984",
-   "mergedAt": "2026-06-27T02:43:17Z",
-   "author": "weizhoublue",
-   "mergedBy": "simon-mo",
-   "force_merged": false
-  },
-  {
-   "number": 35232,
-   "title": "[Build] Show error message when using ROCm with LTO and different compilers",
-   "url": "https://github.com/vllm-project/vllm/pull/35232",
-   "mergedAt": "2026-06-27T02:43:01Z",
-   "author": "davispuh",
-   "mergedBy": "simon-mo",
-   "force_merged": false
-  },
-  {
-   "number": 46644,
-   "title": "[Build] Update vllm to point to vllm-project/flash-attention commit that builds FA3 with torch stable API. ",
-   "url": "https://github.com/vllm-project/vllm/pull/46644",
-   "mergedAt": "2026-06-27T02:42:46Z",
-   "author": "cleonard530",
-   "mergedBy": "simon-mo",
-   "force_merged": false
-  },
-  {
-   "number": 46762,
-   "title": "[ModelRunner V2] Support realtime embeddings",
-   "url": "https://github.com/vllm-project/vllm/pull/46762",
-   "mergedAt": "2026-06-27T02:42:28Z",
-   "author": "njhill",
-   "mergedBy": "simon-mo",
-   "force_merged": false
-  },
-  {
-   "number": 44465,
-   "title": "Vram semaphore infra",
-   "url": "https://github.com/vllm-project/vllm/pull/44465",
-   "mergedAt": "2026-06-27T00:32:52Z",
-   "author": "brandonpelfrey",
-   "mergedBy": "ywang96",
    "force_merged": false
   }
  ]
